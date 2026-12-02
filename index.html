@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Academic homepage of Xinxin Qi. Research interests include deep learning compilers, high-performance inference, automatic kernel generation, and heterogeneous computing.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="Xinxin Qi's Homepage">
+  <meta property="og:site_name" content="Xinxin Qi's Homepage">
+  <title>Xinxin Qi's Homepage</title>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="#top">Xinxin Qi</a>
+      <nav class="main-nav" aria-label="Navigation">
+        <a href="#news">🔥News</a>
+        <a href="#publications">Publications</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="shell layout">
+    <aside class="profile" aria-label="Profile">
+      <div class="profile-placeholder" aria-hidden="true">XQ</div>
+      <div class="profile-identity">
+        <p class="profile-title">Xinxin Qi</p>
+        <p class="profile-meta">Shanghai, China</p>
+      </div>
+      <ul class="profile-links">
+        <li><a href="mailto:qixinxin19@nudt.edu.cn">Email</a></li>
+        <li><a href="https://orcid.org/0000-0001-8316-2934" rel="me">ORCID</a></li>
+        <li><a href="https://github.com/Alva007" rel="me">GitHub</a></li>
+      </ul>
+    </aside>
+
+    <main id="main" tabindex="-1">
+      <section class="intro" id="about" aria-labelledby="intro-title">
+        <h1 id="intro-title">About Me</h1>
+        <p>I am a researcher at <strong>Ant Research’s AGI Research Center</strong>, where I work on intelligent computing systems.</p>
+        <p>I earned my Ph.D. from the National University of Defense Technology in 2026. My doctoral research focused on making better use of heterogeneous processors through automatic kernel generation and tuning and hardware-aware runtime optimization.</p>
+        <p>I now apply this approach to <strong>large language model inference on GPUs</strong>. I study which kernel and runtime optimizations improve end-to-end inference performance, and how AI agents can help discover and validate those optimizations on real workloads.</p>
+      </section>
+
+      <section class="section" id="news" aria-labelledby="news-title">
+        <h2 id="news-title">🔥News</h2>
+        <ul class="news-list">
+          <li class="news-entry"><time datetime="2026-12">2026.12</time><p>Our work on <a href="#paper-irregular-gemm">instruction-level synthesis for irregular GEMMs on VLIW DSPs</a> was published in ACM TACO.</p></li>
+          <li class="news-entry"><time datetime="2026-11">2026.11</time><p>Our paper on <a href="#paper-unstructured-mesh">automatically parallelizing unstructured mesh computations</a> was accepted by ACM TACO.</p></li>
+          <li class="news-entry"><time datetime="2026-09">2026.09</time><p>Our work on <a href="#paper-cluster-gemm">high-performance matrix multiplication on multi-core DSPs</a> appeared at IEEE CLUSTER 2026.</p></li>
+          <li class="news-entry"><time datetime="2026-07">2026.07</time><p><a href="#paper-inferweave">InferWeave</a> was presented at DAC 2026.</p></li>
+          <li class="news-entry"><time datetime="2026-06">2026.06</time><p>Our work on <a href="#paper-attention">attention optimization for MT-3000</a> was published in ACM TACO.</p></li>
+          <li class="news-entry"><time datetime="2025-11">2025.11</time><p>Our paper on <a href="#paper-dynachain">auto-tuning GEMM-like operators</a> appeared at SC 2025.</p></li>
+        </ul>
+      </section>
+
+      <section class="section" id="publications" aria-labelledby="papers-title">
+        <h2 id="papers-title">Selected Publications</h2>
+        <p class="author-legend">* denotes corresponding author. † denotes equal contribution.</p>
+        <ul class="papers">
+          <li class="paper-entry" id="paper-irregular-gemm">
+            <h3>Closing the Efficiency-Flexibility Gap: Instruction-Level Synthesis for Irregular GEMMs on VLIW DSPs</h3>
+            <p class="paper-authors">
+              <strong>Xinxin Qi</strong><sup class="author-mark" title="Equal contribution">†</sup>,
+              Xingyu Hou<sup class="author-mark" title="Equal contribution">†</sup>,
+              Jirong Xiong<sup class="author-mark" title="Equal contribution">†</sup>,
+              Jianbin Fang<sup class="author-mark" title="Corresponding author">*</sup>,
+              Peng Zhang, Yonggang Che
+            </p>
+            <p class="paper-meta"><cite>ACM Transactions on Architecture and Code Optimization (TACO)</cite>, 2026</p>
+          </li>
+          <li class="paper-entry" id="paper-unstructured-mesh">
+            <h3>Automatically Parallelizing Unstructured Mesh Computations on Many-core CPU using Recursive Partitioning</h3>
+            <p class="paper-authors">
+              Tong Lei, <strong>Xinxin Qi</strong>, Haozhong Qiu,
+              Yonggang Che<sup class="author-mark" title="Corresponding author">*</sup>,
+              Chuanfu Xu, Ya Zhang, Yan Wang, Zhe Dai, Jian Zhang
+            </p>
+            <p class="paper-meta"><cite>ACM Transactions on Architecture and Code Optimization (TACO)</cite>, 2026 (accepted)</p>
+          </li>
+          <li class="paper-entry" id="paper-cluster-gemm">
+            <h3>High-Performance General Matrix Multiplications on Modern Multi-Core DSPs</h3>
+            <p class="paper-authors">Xingyu Hou<sup class="author-mark" title="Equal contribution">†</sup>, <strong>Xinxin Qi</strong><sup class="author-mark" title="Equal contribution">†</sup>, Reng Zhang, Jianbin Fang<sup class="author-mark" title="Corresponding author">*</sup>, Peng Zhang, Chun Huang</p>
+            <p class="paper-meta">
+              <cite>IEEE International Conference on Cluster Computing (CLUSTER)</cite>,
+              <span class="paper-reference">2026
+                <a class="paper-link" href="https://doi.org/10.1109/CLUSTER68337.2026.00038" aria-label="Read High-Performance General Matrix Multiplications on Modern Multi-Core DSPs">Paper</a>
+              </span>
+            </p>
+          </li>
+          <li class="paper-entry" id="paper-inferweave">
+            <h3>InferWeave: Efficient LLM Inference on the MT-3000 Processor</h3>
+            <p class="paper-authors"><strong>Xinxin Qi</strong>, Jianbin Fang<sup class="author-mark" title="Corresponding author">*</sup>, Peng Zhang, Yonggang Che</p>
+            <p class="paper-meta">
+              <cite>ACM/IEEE Design Automation Conference (DAC)</cite>,
+              <span class="paper-reference">2026
+                <a class="paper-link" href="https://doi.org/10.1145/3770743.3804174" aria-label="Read InferWeave: Efficient LLM Inference on the MT-3000 Processor">Paper</a>
+              </span>
+            </p>
+          </li>
+          <li class="paper-entry" id="paper-attention">
+            <h3>Optimizing Attention for Large Language Model Inference on the MT-3000 Many-Core Processor</h3>
+            <p class="paper-authors"><strong>Xinxin Qi</strong>, Jianbin Fang<sup class="author-mark" title="Corresponding author">*</sup>, Peng Zhang, Yonggang Che</p>
+            <p class="paper-meta">
+              <cite>ACM Transactions on Architecture and Code Optimization (TACO)</cite>,
+              <span class="paper-reference">2026
+                <a class="paper-link" href="https://doi.org/10.1145/3807449" aria-label="Read Optimizing Attention for Large Language Model Inference on the MT-3000 Many-Core Processor">Paper</a>
+              </span>
+            </p>
+          </li>
+          <li class="paper-entry" id="paper-mtgemm">
+            <h3>mtGEMM: An Efficient GEMM Library for Modern Multi-Core DSPs</h3>
+            <p class="paper-authors">Jianbin Fang, Kainan Yu, Peng Zhang, Dezun Dong, <strong>Xinxin Qi</strong>, Xingyu Hou, Ruibo Wang, Kai Lu</p>
+            <p class="paper-meta">
+              <cite>IEEE Transactions on Parallel and Distributed Systems (TPDS)</cite>,
+              <span class="paper-reference">2026
+                <a class="paper-link" href="https://doi.org/10.1109/TPDS.2026.3664114" aria-label="Read mtGEMM: An Efficient GEMM Library for Modern Multi-Core DSPs">Paper</a>
+              </span>
+            </p>
+          </li>
+          <li class="paper-entry" id="paper-dynachain">
+            <h3>Constraint-Driven Auto-Tuning of GEMM-like Operators for MT-3000 Many-core Processor</h3>
+            <p class="paper-authors"><strong>Xinxin Qi</strong>, Jianbin Fang<sup class="author-mark" title="Corresponding author">*</sup>, Peng Zhang, Yonggang Che, Jie Ren</p>
+            <p class="paper-meta">
+              <cite>International Conference for High Performance Computing, Networking, Storage and Analysis (SC)</cite>,
+              <span class="paper-reference">2025
+                <a class="paper-link" href="https://doi.org/10.1145/3712285.3759898" aria-label="Read Constraint-Driven Auto-Tuning of GEMM-like Operators for MT-3000 Many-core Processor">Paper</a>
+              </span>
+            </p>
+          </li>
+          <li class="paper-entry">
+            <h3>Optimizing General Matrix Multiplications on Modern Multi-core DSPs</h3>
+            <p class="paper-authors">Kainan Yu<sup class="author-mark" title="Equal contribution">†</sup>, <strong>Xinxin Qi</strong><sup class="author-mark" title="Equal contribution">†</sup>, Peng Zhang, Jianbin Fang<sup class="author-mark" title="Corresponding author">*</sup>, Dezun Dong<sup class="author-mark" title="Corresponding author">*</sup>, Ruibo Wang, Tao Tang, Chun Huang, Yonggang Che, Zheng Wang</p>
+            <p class="paper-meta">
+              <cite>IEEE International Parallel and Distributed Processing Symposium (IPDPS)</cite>,
+              <span class="paper-reference">2024
+                <a class="paper-link" href="https://doi.org/10.1109/IPDPS57955.2024.00090" aria-label="Read Optimizing General Matrix Multiplications on Modern Multi-core DSPs">Paper</a>
+              </span>
+            </p>
+          </li>
+          <li class="paper-entry">
+            <h3>Optimizing Stencil Computation on Multi-core DSPs</h3>
+            <p class="paper-authors">Fugeng Zhu<sup class="author-mark" title="Equal contribution">†</sup>, <strong>Xinxin Qi</strong><sup class="author-mark" title="Equal contribution">†</sup>, Peng Zhang, Jianbin Fang<sup class="author-mark" title="Corresponding author">*</sup>, Tao Tang, Yonggang Che<sup class="author-mark" title="Corresponding author">*</sup>, Kainan Yu, Jing Xie, Chun Huang, Jie Ren</p>
+            <p class="paper-meta">
+              <cite>International Conference on Parallel Processing (ICPP)</cite>,
+              <span class="paper-reference">2024
+                <a class="paper-link" href="https://doi.org/10.1145/3673038.3673062" aria-label="Read Optimizing Stencil Computation on Multi-core DSPs">Paper</a>
+              </span>
+            </p>
+          </li>
+          <li class="paper-entry">
+            <h3>HighRPM: Combining Integrated Measurement and Software Power Modeling for High-Resolution Power Monitoring</h3>
+            <p class="paper-authors"><strong>Xinxin Qi</strong>, Juan Chen<sup class="author-mark" title="Corresponding author">*</sup>, Yong Dong<sup class="author-mark" title="Corresponding author">*</sup>, Yuan Yuan, Tao Xu, Rongyu Deng, Zekai Li, Kexing Zhou, Zheng Wang</p>
+            <p class="paper-meta">
+              <cite>International Conference on Parallel Processing (ICPP)</cite>,
+              <span class="paper-reference">2023
+                <a class="paper-link" href="https://doi.org/10.1145/3605573.3605649" aria-label="Read HighRPM: Combining Integrated Measurement and Software Power Modeling for High-Resolution Power Monitoring">Paper</a>
+              </span>
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" id="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <ul class="education-list">
+          <li><strong>Ph.D.</strong>, National University of Defense Technology, 2022–2026 · National Scholarship</li>
+          <li><strong>Master’s</strong>, National University of Defense Technology, 2019–2021 · National Scholarship</li>
+          <li><strong>Bachelor’s</strong>, Sun Yat-sen University, 2015–2019</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
